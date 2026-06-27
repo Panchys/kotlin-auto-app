@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D1B2A">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Conductores Destacados"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:padding="20dp"
+        android:background="#1565C0"/>
+
+    <ListView
+        android:id="@+id/listaConductores"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#1E3A5F"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>
